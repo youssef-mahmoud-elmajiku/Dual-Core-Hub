@@ -1,0 +1,36 @@
+name: dual_core_hub
+description: "Dual-Core: Academic & Agency AI Operating System built in Flutter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.5.1
+  
+  # Design & Icons
+  google_fonts: ^6.2.1
+  lucide_icons: ^0.359.0
+  flutter_animate: ^4.5.0
+  percent_indicator: ^4.2.3
+  flip_card: ^0.7.0
+  
+  # Networking & AI
+  google_generative_ai: ^0.4.0
+  http: ^1.2.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,11 @@
+{
+  "name": "Remix Dual-Core: Academic \u0026 Agency Hub",
+  "description": "Smart cross-domain productivity app balancing Academic Life and Elmajiku Code Agency with Gemini AI lecture scanner, conflict scheduling, flashcards, and financial analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
